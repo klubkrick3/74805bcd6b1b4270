@@ -1,0 +1,9 @@
+Video URL:
+https://klubkrick3.github.io/player/?list=https://raw.githubusercontent.com/klubkrick3/74805bcd6b1b4270/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://klubkrick3.github.io/player/?list=https://raw.githubusercontent.com/klubkrick3/74805bcd6b1b4270/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs & Songs): https://user-images.lasyhost.tech/subtitles/49aaa777c6533efc1f2070a3435b6cce.ass
+  - eng (Dialogue): https://user-images.lasyhost.tech/subtitles/d0ebbabf11c476d89ce3b1824336ebb0.ass
